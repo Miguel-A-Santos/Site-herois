@@ -1,0 +1,32 @@
+nav{
+    background-color: rgb(75, 75, 75);
+    padding: 2px;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+}
+nav li{
+    margin: 0 3px;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    font-size: 0.7em;}
+h1{
+    background-color: rgb(255, 251, 3);
+    color: rgb(1, 67, 247);
+    text-align: center;
+}
+h2{
+    background-color: rgb(250, 233, 2);
+    color: rgb(0, 0, 0);
+    text-align: center;
+}
+p{
+    font-size: 26px;
+}
+img{
+    width: 400px;
+    height: 400px;
+}
